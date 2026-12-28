@@ -36,7 +36,7 @@ Python 3 (Google Colab default). `project.ipynb` uses only the standard library:
 4. Expected output: variant 1, goal F, removed edge `('B', 'E')`; simulator tests reject illegal actions; BFS and A* both return a 3-move route S -> A -> C -> F followed by Deliver, and the final state is `('F', True)`.
 
 ## Phase 2: mission data preparation
-- **Phase 1 submitted commit:** https://github.com/MohamedAlMasoudi/cs453-ai-project/commit/199ab896fc61ac6277862a381982479efd7ce89f
+- **Phase 1 submitted commit:** https://github.com/MohamedAlMasoudi/cs453-ai-project/commit/5110469
 - **Inputs:** `route_moves`, `workload_count`, `service_effort`, `busy_period`. **Target:** `delayed`. **Identifier (not an input):** `mission_id`.
 - **Run:** open `phase2_data.ipynb` in Colab and select **Runtime > Restart session and run all**. No upload is needed because the notebook uses its embedded copy of the CSV data.
 - **Expected output:** prepared dimensions (100, 6), one missing value in each numeric input, a 70/15/15 split with no mission-ID overlap, and a training chart with 36 delayed and 34 not delayed missions.
